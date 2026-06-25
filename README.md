@@ -1,5 +1,7 @@
 # Wage Receipt Compressor
 
+SPDX-License-Identifier: Apache-2.0
+
 Windows 11 WinForms app for compressing monthly wage receipt PDFs with Ghostscript and qpdf.
 
 This repository intentionally does not include Ghostscript, qpdf, payroll PDFs, or generated build output. Put third-party tools under the ignored `tools` folder locally, or point the app to installed executables in `appsettings.json`.
@@ -83,6 +85,7 @@ Supported language values are `es` and `en`. Spanish is the default.
 
 ## Privacy and Licensing Notes
 
+- This project's source code is licensed under the Apache License 2.0. See `LICENSE`.
 - Do not commit wage receipt PDFs.
 - Do not commit Ghostscript or qpdf binaries under `tools`.
 - Review Ghostscript and qpdf licenses before distributing a packaged app that includes their files.
