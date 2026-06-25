@@ -85,6 +85,7 @@ Supported language values are `es` and `en`. Spanish is the default.
 
 ## Privacy and Licensing Notes
 
+- Copyright 2026 Nicolás Guasch.
 - This project's source code is licensed under the Apache License 2.0. See `LICENSE`.
 - Do not commit wage receipt PDFs.
 - Do not commit Ghostscript or qpdf binaries under `tools`.

@@ -8,6 +8,7 @@
     <AssemblyName>WageReceiptCompressor</AssemblyName>
     <RootNamespace>WageReceiptCompressor</RootNamespace>
     <Version>1.0.0</Version>
+    <Copyright>Copyright 2026 Nicolás Guasch</Copyright>
     <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
     <ApplicationManifest>app.manifest</ApplicationManifest>
     <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
