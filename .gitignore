@@ -1,0 +1,30 @@
+# Build outputs
+bin/
+obj/
+publish/
+
+# Local third-party tools.
+# Ghostscript and qpdf are intentionally not committed.
+tools/
+
+# Local IDE/user state
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Generated packages and binaries
+*.nupkg
+*.snupkg
+*.exe
+*.dll
+*.pdb
+
+# Payroll PDFs and local test outputs
+*.pdf
+
+# Logs/temp files
+*.log
+*.tmp
+TestResults/
